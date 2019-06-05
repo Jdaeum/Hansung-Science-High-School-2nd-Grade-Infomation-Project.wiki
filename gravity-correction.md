@@ -16,7 +16,7 @@ delta g(B) = 0.0419*rho*h
 지형 보정값(delta g(t)) = 실제 밀도 * 초기 지형 보정값 / 2.0
 
 4. theoretical gravitational value (표준 중력값)
-g = 978.03267714*(1+0.00193185138639(sin theta)^2)/sqrt(1+0.00669437999013(sin theta)^2)
+g = 978.03267714*(1+0.00193185138639(sin theta)^2)/sqrt(1-0.00669437999013(sin theta)^2)
 
 5. 완전 부게 이상
 g(B) = g(FA) - delta g(B) + delta g(T) 
